@@ -9,12 +9,13 @@
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
           <entry name="/home/rk007/.m2/repository/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+          <entry name="/home/rk007/.m2/repository/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
         </processorPath>
         <module name="api-gateway" />
         <module name="reconciliation-service" />
         <module name="payment-service" />
-        <module name="notification-service" />
         <module name="wallet-service" />
+        <module name="notification-service" />
       </profile>
     </annotationProcessing>
   </component>
